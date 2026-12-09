@@ -67,3 +67,7 @@
 
   Github地址：[marktext](https://github.com/marktext/marktext)
 
+* Plainsay：一款开源（MIT）原生 macOS 菜单栏语音输入工具（Swift/AppKit + SwiftUI），支持 Apple silicon 本地运行 WhisperKit 与 NVIDIA Parakeet TDT v3。
+
+  Github地址：[Plainsay](https://github.com/conrader/plainsay)（[官网](https://plainsay.app)）
+
