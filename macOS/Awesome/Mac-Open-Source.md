@@ -71,3 +71,10 @@
 
   Github地址：[Plainsay](https://github.com/conrader/plainsay)（[官网](https://plainsay.app)）
 
+* VoxtMini：一款开源（Apache-2.0）的 macOS 语音输入工具，在任意 App 里按快捷键说话即可输入文字，也能翻译和改写；默认使用本地模型，听写支持中文、英文和日文，需要 Apple 芯片和 macOS 15 及以上。
+
+  Github地址：[VoxtMini](https://github.com/hehehai/VoxtMini)（[官网](https://actnow.dev/zh/voxtmini)）
+
+* AudioSmith：一款开源（AGPL-3.0）的 macOS 语音工作室，支持文本转语音、声音设计与克隆、有声书制作、视频配音和语音转文字，模型在本机运行，需要 Apple 芯片和 macOS 15 及以上。
+
+  Github地址：[AudioSmith](https://github.com/hehehai/AudioSmith)（[官网](https://actnow.dev/zh/audiosmith)）
