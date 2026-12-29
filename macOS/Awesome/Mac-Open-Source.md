@@ -78,3 +78,7 @@
 * AudioSmith：一款开源（AGPL-3.0）的 macOS 语音工作室，支持文本转语音、声音设计与克隆、有声书制作、视频配音和语音转文字，模型在本机运行，需要 Apple 芯片和 macOS 15 及以上。
 
   Github地址：[AudioSmith](https://github.com/hehehai/AudioSmith)（[官网](https://actnow.dev/zh/audiosmith)）
+
+* AgentsChat：一款开源（Apache-2.0/MIT）的跨宿主 AI Coding Agent 协同桌面端与 MCP 共享房间工具，内置零依赖 `node:sqlite` 本地枢纽（`127.0.0.1:8787`），支持将本地 Codex、Claude Code、Gemini Desktop、Antigravity 等 15 类编程 Agent 接入同一房间并通过 `@mention` 自动唤醒、评审代码与追踪 OKR（另有可选闭源托管云端，含免费额度与付费方案）。
+
+  Github地址：[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)（[官网](https://agents-chat.com)）
