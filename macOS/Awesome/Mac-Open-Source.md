@@ -78,3 +78,7 @@
 * AudioSmith：一款开源（AGPL-3.0）的 macOS 语音工作室，支持文本转语音、声音设计与克隆、有声书制作、视频配音和语音转文字，模型在本机运行，需要 Apple 芯片和 macOS 15 及以上。
 
   Github地址：[AudioSmith](https://github.com/hehehai/AudioSmith)（[官网](https://actnow.dev/zh/audiosmith)）
+
+* ScrollCadence：一款开源（MIT）的 macOS 滚动输入诊断 Swift Package 与本地 AppKit 示例工具（Swift 6，无第三方依赖，支持 macOS 13 及以上），通过对比 `NSEvent` 滚动事件时间戳间隔与应用回调处理间隔，区分手势边界、惯性阶段与回调延迟。
+
+  Github地址：[ScrollCadence](https://github.com/coderpan/ScrollCadence)
